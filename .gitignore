@@ -1,0 +1,117 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Translations
+*.mo
+*.pot
+
+# Virtualenvs
+venv/
+venv3/
+.env/
+.env
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.idea/             # PyCharm
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+*.sql
+*.tar
+*.bak
+
+# OS files
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Chroma / vector DB persistence and data (if local)
+data/
+data/**
+
+# Build artifacts
+dist/
+build/
+
+# Sensitive environment files
+.env
+.env.local
+.env.*.local
+.envrc
+secret_keys.txt
+credentials.json
+aws_credentials
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Reportlab / generated reports
+*.pdf
+
+# Other
+coverage/
+tmp/
+temp/
