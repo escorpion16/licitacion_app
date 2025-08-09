@@ -12,10 +12,10 @@ PROMPT_CHECK_REQUIREMENTS = """
 Eres un analista que compara una propuesta con el pliego.
 Responde en JSON con esta estructura:
 {{
-    "Garantía": {{"estado":"Cumple|Parcial|No cumple", "justificación":"...", "evidencia":"...."}},
+    "Garantía": {{"estado":"Cumple|Parcial|No cumple", "justification":"...", "evidence":"...."}},
     "Cronograma": {{ ... }},
     "Alcance técnico": {{ ... }},
-    "Precio": {{ "estado": "Comparar", "value": <numero or null>, "justificación": "...", "evidencia":"..."}}
+    "Precio": {{ "estado": "Comparar", "value": <numero or null>, "justification": "...", "evidence":"..."}}
 }}
 Pliego (fragmentos relevantes):
 {pliego}
