@@ -1,6 +1,6 @@
 from langchain.chat_models import ChatOpenAI
 from langchain.chains import RetrievalQA
-from langchain.propmpts import PromptTemplate
+from langchain.prompts import PromptTemplate
 from config import OPENAI_API_KEY, LLM_MODEL
 from prompts import PROMPT_CHECK_REQUIREMENTS, PROMPT_SUMMARY_COMPARISON, PROMPT_CLASSIFY_SECTION
 import json

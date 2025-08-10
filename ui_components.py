@@ -1,7 +1,7 @@
 import streamlit as st
 
 def render_header():
-    col1, ol2 = st.columns([0.8, 0.2])
+    col1, col2 = st.columns([0.8, 0.2])
     with col1:
         st.markdown("<h1 style='color:#1A1415'>IA - Analizador de Licitaciones</h1>", unsafe_allow_html=True)
         st.markdown("**Reto1** - Optimización Inteligente de Procesos de Licitación")
