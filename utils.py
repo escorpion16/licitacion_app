@@ -4,6 +4,8 @@ from reportlab.pdfgen import canvas
 from pathlib import Path
 from pdf2image import convert_from_path
 import pytesseract
+import os
+import shutil
 
 def validate_ruc_format(ruc: str) -> bool:
     """Validación simple de RUC (Ecuador: 13 dígitos)."""
@@ -34,3 +36,20 @@ def export_report_pdf(filename: str, title: str, content: str):
             y = height - 40
     c.save()
     return str(p)
+
+
+def cleanup_temp_files():
+    """Limpia archivos temporales al cerrar la aplicación"""
+    import atexit
+    import tempfile
+
+    def cleanup():
+        temp_dir = os.path.join(tempfile.gettempdir(), "licitacion_*")
+        import glob
+        for folder in glob.glob(temp_dir):
+            try:
+                shutil.rmtree(folder)
+            except:
+                pass
+
+    atexit.register(cleanup)
