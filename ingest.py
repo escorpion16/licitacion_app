@@ -25,7 +25,7 @@ def load_pdf_with_fallback(path: str) -> List[Document]:
         return [Document(page_content=ocr_text, meta={"source": os.path.basename(path)})]
     return docs
 
-def chunk_document(docs: List[Document], chunk_size: int = 1200, chunk_overlap: int = 200) -> List[Document]:
+def chunk_documents(docs: List[Document], chunk_size: int = 1200, chunk_overlap: int = 200) -> List[Document]:
     """Divide documentos en chunks para embeddings"""
     splitter = CharacterTextSplitter(chunk_size=chunk_size,chunk_overlap=chunk_overlap)
     chunks = splitter.split_documents(docs)
